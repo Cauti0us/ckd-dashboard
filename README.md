@@ -1,6 +1,10 @@
 # CKD AI Prediction Dashboard
 
-Options to share the app so others can open on their phones:
+快速打開應用網頁：
+
+- [點此打開 CKD Dashboard Web App](https://share.streamlit.io/Cauti0us/ckd-dashboard/master/app.py)
+
+> 如果還沒部署到 Streamlit Community Cloud，先照下面步驟部署一次，然後再點上面的連結。
 
 ## Deploy to Streamlit Community Cloud (recommended)
 1. Push this repository to GitHub.
